@@ -1,0 +1,32 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>VulnX — AI Vulnerability Triage</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header><h1>VulnX</h1><p>AI-powered vulnerability triage & remediation</p></header>
+
+    <section class="scan-panel">
+      <input id="target-input" placeholder="Enter domain or IP (e.g. example.com)" />
+      <button id="start-btn">Start Scan</button>
+      <div id="status">Idle</div>
+    </section>
+
+    <section id="results" class="results hidden">
+      <h2>Scan Results</h2>
+      <div id="summary" class="card"></div>
+      <div id="ports" class="card"></div>
+      <div id="ssl" class="card"></div>
+      <div id="whois" class="card"></div>
+      <div id="cves" class="card"></div>
+      <a id="report-link" class="btn" target="_blank">Download HTML Report</a>
+    </section>
+
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
